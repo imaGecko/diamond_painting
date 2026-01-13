@@ -202,7 +202,7 @@
 		{
 			"name": "Black",
 			"dmc": "310",
-			"colour": "#000",
+			"colour": "#000000",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-310/"
 		},
 		{
@@ -470,9 +470,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-436/"
 		},
 		{
-			"name": "#E4BB8E",
-			"dmc": "437 Camel",
-			"colour": "",
+			"name": "Camel",
+			"dmc": "437",
+			"colour": "#E4BB8E",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-437/"
 		},{
 			"name": "Bright Yellow",
@@ -1363,9 +1363,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-893/"
 		},
 		{
-			"name": "#FFB2BB",
-			"dmc": "894 Rose",
-			"colour": "",
+			"name": "Rose",
+			"dmc": "894",
+			"colour": "#FFB2BB",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-894/"
 		},{
 			"name": "Bottle Green",
@@ -1488,9 +1488,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-921/"
 		},
 		{
-			"name": "#E27323",
-			"dmc": "922 Terracotta",
-			"colour": "",
+			"name": "Terracotta",
+			"dmc": "922",
+			"colour": "#E27323",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-922/"
 		},{
 			"name": "Pearl of Tahiti",
@@ -1679,9 +1679,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-966/"
 		},
 		{
-			"name": "#FFDED5",
-			"dmc": "967 Rose Flammant",
-			"colour": "",
+			"name": "Rose Flammant",
+			"dmc": "967",
+			"colour": "#FFDED5",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-967/"
 		},{
 			"name": "Orange neon",
@@ -1714,9 +1714,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-976/"
 		},
 		{
-			"name": "#DC9C56",
-			"dmc": "977 Caramel",
-			"colour": "",
+			"name": "Caramel",
+			"dmc": "977",
+			"colour": "#DC9C56",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-977/"
 		},{
 			"name": "Box Green",
@@ -1731,9 +1731,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-987/"
 		},
 		{
-			"name": "#738B5B",
-			"dmc": "988 Verveine",
-			"colour": "",
+			"name": "Verveine",
+			"dmc": "988",
+			"colour": "#738B5B",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-988/"
 		},{
 			"name": "Fennel Green",
@@ -2000,9 +2000,9 @@
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-3608/"
 		},
 		{
-			"name": "#F4AED7",
-			"dmc": "3609 Cyclamen",
-			"colour": "",
+			"name": "Cyclamen",
+			"dmc": "3609",
+			"colour": "#F4AED7",
 			"url": "https://diamant-strass-dmc.com/en/perles-broderie/bag-diamonds-dmc-3609/"
 		},{
 			"name": "Black Dahlia",

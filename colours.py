@@ -1,43 +1,14 @@
-#precalculating a dmc json by calculating the rgb, srg, linear rgb and oklab values from their respective hex rgb string
-'''
-from
-{
-    "src":url,
-    "data":[
-        "name":colour name string,
-        "dmc": colour code string,
-        "rgb": rgb string,
-        "url": url
-    ]
-}
-to
-{
-    "palette": string
-    "version": string
-    "meta":{
-        "src": {
-            "en": "https://...",
-            "de": "https://..."
-        },
-        "srcNote": "RGB values are extracted from the website and only provide approximations"
-    }
-    "colours": [
-        {
-            "id": str,
-            "code":str,
-            "url":str,
-            "names": { 
-                "en": str, 
-                "de": str 
-            },
-            "hex": str,
-            "rgb": [int,int,int], # 0-255
-            "srgb": [float, float, float], # 0-1
-            "linear": [float, float, float],
-            "oklab": [float, float, float]
-        },
-        ...
-    ]
-}
-'''
+from typing import Tuple
+from oklab_lite import Oklab, rgb_to_oklab, delta_e
+from data_loader import Colour, Palette, load_data
 
+def find_nearest(c:Oklab, palette: Palette) -> Tuple[str,Colour]:
+    return min(
+        palette.items(),
+        key=lambda item: delta_e(c, item[1]["oklab"])
+    )
+
+if __name__ == "__main__":
+    data = load_data()
+    c = rgb_to_oklab((253,255,216))
+    print(find_nearest(c, data["colours"]))
