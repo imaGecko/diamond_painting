@@ -31,7 +31,9 @@ class Meta(TypedDict):
     srcNote: str
     oklabSpec: str
     
-Palette = Dict[str, Colour]
+DMC = str
+
+Palette = Dict[DMC, Colour]
 
 class PaletteData(TypedDict):
     name: str
