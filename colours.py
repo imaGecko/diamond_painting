@@ -17,7 +17,7 @@ def find_nearest(c:Oklab, palette: Palette) -> Tuple[DMC, float, Colour]:
     '''
     code, nearest = min(
         palette.items(),
-        key=lambda item: delta_e(c, item[1]["oklab"])
+        key=lambda item: delta_e(c, item[1]["oklab"], 0.5)
     )
     return code, delta_e(c, nearest["oklab"]), nearest
 
@@ -32,7 +32,6 @@ def find_nearest_dmc(c:RGB) -> Tuple[DMC, float, Colour]:
     :rtype: Tuple[DMC, float, Colour]
     '''
     return find_nearest(rgb_to_oklab(c), data["colours"])
-
 
 if __name__ == "__main__":
     data = load_data()
